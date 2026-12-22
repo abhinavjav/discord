@@ -21,6 +21,6 @@ Multithreaded Python utility that validates Discord tokens and writes working on
 ## Install
 
 ```bash
-git clone https://github.com/<you>/discord-token-checker.git
+git clone https://github.com/AbhinavVxd/discord.git
 cd discord-token-checker
 pip install requests
